@@ -1,2 +1,4 @@
 Pada pekan ketiga ini saya membuat modul admin yang berfungsi untuk menampilkan halaman admin seperti Dashboard dan product. Serta saya menambahkan navigasi pada setiap halaman. Didalam modul admin terdapat dua buah button yaitu button dashboard yang apabila di klik akan mengarah kehalaman dashboard  serta button product apanila di klik akan mengarah pada halaman product. Berikut tampilan modul atau halaman admin sebagai berikut.
 ![Screenshot (191)](https://user-images.githubusercontent.com/84328436/121807522-b2a47500-cc7e-11eb-8853-21279bd9e775.png)
+
+![Screenshot (192)](https://user-images.githubusercontent.com/84328436/121812647-d96ca680-cc92-11eb-943e-bd56872d3211.png)
