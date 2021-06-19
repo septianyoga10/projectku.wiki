@@ -2,3 +2,6 @@ Pada pekan keempat ini saya telah membuat halaman admnin/dashboard dan admin/pro
 
 nb:
 product = costumers
+
+![Screenshot (194)](https://user-images.githubusercontent.com/84328436/122630532-9f662f00-d0ee-11eb-9685-cfb9fe143492.png)
+![Screenshot (195)](https://user-images.githubusercontent.com/84328436/122630533-9f662f00-d0ee-11eb-95b6-5edf3ce16e44.png)
